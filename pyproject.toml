@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alice-causal"
+version = "0.1.0"
+description = "ALICE causal discovery: paper checkpoint, inference, and benchmark metrics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["torch>=2.2", "numpy>=1.24", "scipy>=1.10", "einops>=0.7", "typing-extensions>=4.8", "safetensors>=0.4", "huggingface-hub>=0.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+alice-evaluate = "alice.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"alice.datasets" = ["catalog.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

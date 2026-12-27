@@ -1,0 +1,50 @@
+[
+  {
+    "name": "alice_synthetic_suite",
+    "episodes": 2025,
+    "task": "graph_recovery",
+    "display_name": "ALICE Synthetic Suite"
+  },
+  {
+    "name": "realization_tabular",
+    "episodes": 100,
+    "task": "invariance",
+    "display_name": "Realization (Tabular)"
+  },
+  {
+    "name": "realization_time_series",
+    "episodes": 100,
+    "task": "invariance",
+    "display_name": "Realization (Time Series)"
+  },
+  {
+    "name": "mechanism_homogeneous",
+    "episodes": 100,
+    "task": "invariance",
+    "display_name": "Mechanism (Homogeneous)"
+  },
+  {
+    "name": "mechanism_heterogeneous",
+    "episodes": 100,
+    "task": "invariance",
+    "display_name": "Mechanism (Heterogeneous)"
+  },
+  {
+    "name": "mechanism_time_series",
+    "episodes": 100,
+    "task": "invariance",
+    "display_name": "Mechanism (Time Series)"
+  },
+  {
+    "name": "width_noise",
+    "episodes": 100,
+    "task": "width_noise_invariance",
+    "display_name": "Width (Noise)"
+  },
+  {
+    "name": "width_structured",
+    "episodes": 100,
+    "task": "width_structured_invariance",
+    "display_name": "Width (Structured)"
+  }
+]
